@@ -1,0 +1,24 @@
+\begin{table}[H]
+\caption{Discrimination by the EEG and by recording timing alone.\label{tab:TableTiming}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llll}
+\toprule
+Comparison & n & EEG, AUC (95\% CI) & Recording timing only, AUC (95\% CI) \\
+\midrule
+sg vs cg & 45/66 & 0.77 (0.69--0.83) & 0.92 (0.87--0.96) \\
+Transfer to sg2, $\bar{T}$ (sg2 vs held-out cg) & 24/66 & 0.59 (0.47--0.70) & 0.52 (0.40--0.63) \\
+sg2 vs cg$^{a}$ & 24/66 & 0.57 (0.48--0.66) & 0.72 (0.63--0.80) \\
+sg vs cg within timing pattern 1 & 44/22 & 0.68 (0.58--0.78) & 0.84 (0.75--0.92) \\
+Early vs late controls & 17/49 & 0.62 (0.52--0.71) & 0.99 (0.98--1.00) \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{adjustwidth}
+\vspace{2pt}
+\begin{adjustwidth}{-\extralength}{0cm}
+\noindent{\footnotesize EEG: relative band power with the pipeline of the primary analysis. Recording timing only: an SVM trained on six variables from the event markers, namely the time of the first marker and the durations of the four 60-s blocks and of the long block; it uses no EEG, date or clock time. Both models were validated by participant; 95\% CI from a participant bootstrap without refitting. The first three rows use the folds of the main analysis, the other rows folds stratified by participant (Table~\ref{tab:TableS5}). Early controls were recorded in February and March 2022, late controls from May to September 2022. $^{a}$ The timing-only value is a post hoc comparison. Without the time of the first marker, the timing-only AUC was 0.91 for sg vs cg and 0.77 within pattern 1; with logistic regression instead of the SVM, it was 0.87 and 0.63.}
+\end{adjustwidth}
+\end{table}

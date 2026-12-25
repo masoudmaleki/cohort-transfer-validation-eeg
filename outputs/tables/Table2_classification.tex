@@ -1,0 +1,42 @@
+\begin{table}[H]
+\caption{Subject-level classification of offenders and controls. The primary analysis compares the source offender cohort (sg) with the controls on the long eyes-closed block; each further row changes one element of the analysis.\label{tab:Table2}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lllccccr}
+\toprule
+Analysis & n & AUC (95\% CI) & Bal. acc. & Sens. & Spec. & GD & p (N) \\
+\midrule
+\multicolumn{8}{l}{\textit{Primary}} \\
+Long eyes-closed block, relative power & 45/66 & 0.77 (0.69--0.83) & 0.66 & 0.46 & 0.86 & 0.61 & $<$0.001 (1000) \\
+\midrule
+\multicolumn{8}{l}{\textit{Sensitivity}} \\
+Eyes-closed epochs & 45/66 & 0.69 (0.61--0.75) & 0.60 & 0.41 & 0.79 & 0.68 & 0.005 (200) \\
+Eyes-open epochs & 45/66 & 0.73 (0.65--0.80) & 0.66 & 0.53 & 0.79 & 0.59 & 0.005 (200) \\
+All four epochs & 45/66 & 0.76 (0.69--0.82) & 0.66 & 0.45 & 0.86 & 0.61 & 0.005 (200) \\
+Absolute power & 45/66 & 0.84 (0.76--0.90) & 0.72 & 0.57 & 0.87 & 0.51 & 0.005 (200) \\
+sg + sg2 vs cg & 69/66 & 0.66 (0.58--0.73) & 0.61 & 0.60 & 0.62 & 0.63 & $<$0.001 (1000) \\
+\midrule
+\multicolumn{8}{l}{\textit{Nuisance variables}} \\
+Age, clock time and muscle index only & 45/66 & 0.66 (0.55--0.75) & 0.59 & 0.33 & 0.85 & 0.71 & -- \\
+EEG + age, clock time and muscle index & 45/66 & 0.75 (0.68--0.82) & 0.65 & 0.45 & 0.84 & 0.62 & -- \\
+EEG adjusted for age, clock time and muscle index & 45/66 & 0.75 (0.67--0.81) & 0.66 & 0.49 & 0.83 & 0.60 & 0.005 (200) \\
+\midrule
+\multicolumn{8}{l}{\textit{Subsets (no retraining)}} \\
+Offenders without cocaine or cannabis use & 14/66 & 0.72 (0.60--0.83) & -- & -- & -- & -- & -- \\
+Offenders with cocaine or cannabis use & 31/66 & 0.78 (0.70--0.85) & -- & -- & -- & -- & -- \\
+Ages 15--18 in both groups & 39/64 & 0.76 (0.68--0.83) & -- & -- & -- & -- & -- \\
+\midrule
+\multicolumn{8}{l}{\textit{Spatial}} \\
+Without the C block & 45/66 & 0.71 (0.62--0.78) & 0.62 & 0.42 & 0.83 & 0.66 & 0.005 (200) \\
+A block only & 45/66 & 0.55 (0.47--0.63) & 0.52 & 0.25 & 0.78 & 0.80 & 0.104 (200) \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{adjustwidth}
+\vspace{2pt}
+\begin{adjustwidth}{-\extralength}{0cm}
+\noindent{\footnotesize n: offenders/controls. AUC: subject-level AUC averaged over 20 repetitions of subject-wise nested cross-validation (5 outer folds); 95\% CI from a class-stratified participant bootstrap (2000 resamples) without refitting. Balanced accuracy, sensitivity, specificity and Golden Distance (GD; 0 is ideal) at a decision value of 0, offenders positive, averaged over repetitions. p: label permutation at the participant level, p = (k + 1)/(N + 1), N in parentheses, unadjusted. The p value of the primary analysis is conditional on the segment and the feature level, which were chosen after earlier analyses of these data; the other p values are descriptive. Subsets reuse the held-out scores of the primary model; threshold metrics and p are not reported for them.}
+\end{adjustwidth}
+\end{table}

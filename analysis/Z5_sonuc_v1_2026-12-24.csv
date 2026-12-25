@@ -1,0 +1,22 @@
+﻿analysis,measure,value,ci_low,ci_high,n_pos,n_neg,n_target,N_perm,p,note
+Z5a,135 kişi S_bar en küçük,0.7633,,,,,,,,sub-1033sg
+Z5a,135 kişi S_bar en büyük,0.7796,,,,,,,,sub-1074sg
+Z5a,135 kişi T_bar en küçük,0.5706,,,,,,,,sub-1083sg2
+Z5a,135 kişi T_bar en büyük,0.6049,,,,,,,,sub-1108sg2
+Z5a,135 kişi Delta en küçük,0.164,,,,,,,,sub-1108sg2
+Z5a,135 kişi Delta en büyük,0.1982,,,,,,,,sub-1083sg2
+Z5a,24 sg2 S_bar en küçük,0.7688,,,,,,,,sub-1076sg2
+Z5a,24 sg2 S_bar en büyük,0.7688,,,,,,,,sub-1076sg2
+Z5a,24 sg2 T_bar en küçük,0.5706,,,,,,,,sub-1083sg2
+Z5a,24 sg2 T_bar en büyük,0.6049,,,,,,,,sub-1108sg2
+Z5a,24 sg2 Delta en küçük,0.164,,,,,,,,sub-1108sg2
+Z5a,24 sg2 Delta en büyük,0.1982,,,,,,,,sub-1083sg2
+Z5b,Sensitivity,0.4556,0.3455,0.5678,45.0,66.0,24.0,,,
+Z5b,Specificity,0.8606,0.7947,0.9182,45.0,66.0,24.0,,,
+Z5b,BA,0.6581,0.5938,0.7208,45.0,66.0,24.0,,,
+Z5b,n_misclassified,33.7,27.45,40.35,45.0,66.0,24.0,,,
+Z5b,tgt_above0,0.2529,0.1354,0.3942,45.0,66.0,24.0,,,
+Z5c,GD_src,0.6087,0.5093,0.7022,45.0,66.0,24.0,,,
+Z5c,GD_tgt,0.7613,0.65,0.849,45.0,66.0,24.0,,,
+Z5c,GD_diff,0.1526,0.0161,0.2792,45.0,66.0,24.0,,,
+Z5c,GD rastgele atama (45/66),0.7633,,,,,,,,

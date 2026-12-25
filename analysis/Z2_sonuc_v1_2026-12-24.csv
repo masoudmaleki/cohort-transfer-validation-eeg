@@ -1,0 +1,8 @@
+﻿analysis,measure,value,ci_low,ci_high,n_pos,n_neg,n_target,N_perm,p,note
+Z2a,Örüntü 1 sg – Örüntü 1 cg,0.7731,0.6598,0.8706,44.0,22.0,,,,
+Z2a,Örüntü 1 sg – Örüntü 2 cg,0.795,0.7126,0.8714,44.0,24.0,,,,
+Z2a,Örüntü 1 sg – Örüntü 3 cg,0.7326,0.6149,0.8421,44.0,20.0,,,,
+Z2a,Örüntü 1 cg (1) – Örüntü 2 cg (0),0.4833,0.337,0.6321,22.0,24.0,,,,
+Z2b,kişi AUC,0.6826,0.5786,0.7766,44.0,22.0,,1000.0,0.009,
+Z2c,"çekiliş AUC ortancası (%2,5–%97,5)",0.6695,0.5768,0.8304,44.0,22.0,,,,100 çekiliş
+Z2c,Z2b AUC'sinden küçük ya da eşit çekiliş payı,0.57,,,,,,,,

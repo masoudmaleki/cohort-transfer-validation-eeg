@@ -1,0 +1,7 @@
+﻿Transfer,Source AUC S̄ (95% CI),Transfer AUC T̄ (95% CI),Transfer gap Δ (95% CI)
+sg → sg2 (main analysis),0.77 (0.70–0.83),0.59 (0.47–0.70),0.18 (0.07–0.30)
+"sg → sg2, adjusted for age, clock time, muscle index",0.74 (0.68–0.80),0.60 (0.51–0.71),0.14 (0.03–0.24)
+sg2 → sg,0.57 (0.48–0.66),0.52 (0.45–0.59),0.04 (-0.05–0.14)
+New offenders: sg2 vs held-out late controls,0.79 (0.72–0.85),0.61 (0.50–0.72),0.18 (0.08–0.28)
+New controls: held-out sg vs early controls,0.79 (0.72–0.85),0.67 (0.55–0.78),0.12 (0.01–0.24)
+New offenders and new controls: sg2 vs early controls,0.79 (0.72–0.85),0.47 (0.33–0.62),0.32 (0.16–0.48)

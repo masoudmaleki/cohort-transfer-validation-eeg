@@ -1,0 +1,7 @@
+﻿file,stored_key,new_key,n_subjects,n_stored,max_abs_diff,n_exact_equal,n_values
+07de_longblock_features,B,LB_B,100,100,0.0,204800,204800
+07f_sg2_longblock_features,B,LB_B,24,24,0.0,49152,49152
+07_features,A,EP_A,100,100,0.0,204800,204800
+07_features,B,EP_B,100,100,0.0,204800,204800
+07de_sg2_features,A,EP_A,24,25,0.0,49152,49152
+07de_sg2_features,B,EP_B,24,25,0.0,49152,49152

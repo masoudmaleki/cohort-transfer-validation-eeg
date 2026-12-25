@@ -1,0 +1,6 @@
+﻿analysis,measure,value,ci_low,ci_high,n_pos,n_neg,n_target,N_perm,p,note
+Z4,kişi AUC,0.7451,0.6743,0.8066,45.0,66.0,,,,
+Z4,S_bar,0.7432,0.6824,0.8041,,,24.0,,,
+Z4,T_bar,0.6048,0.5073,0.7089,,,24.0,,,
+Z4,Delta,0.1384,0.0334,0.243,,,24.0,,,
+Z4,bootstrap p (Δ ≤ 0),0.004,,,,,,,,

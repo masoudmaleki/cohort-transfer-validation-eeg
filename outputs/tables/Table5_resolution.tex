@@ -1,0 +1,23 @@
+\begin{table}[H]
+\caption{Subject-level AUC by spatial resolution, classifier and channel exclusion.\label{tab:Table4}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lllll}
+\toprule
+Resolution & SVM, no exclusion & SVM, with exclusion & LR, no exclusion & LR, with exclusion \\
+\midrule
+Channel (512 features) & 0.77 (0.69--0.83) & 0.75 (0.67--0.81) & 0.76 (0.68--0.83) & 0.72 (0.64--0.80) \\
+Region (16) & 0.67 (0.58--0.75) & 0.69 (0.60--0.77) & 0.59 (0.49--0.68) & 0.58 (0.49--0.68) \\
+Global (4) & 0.66 (0.57--0.75) & 0.67 (0.58--0.76) & 0.49 (0.39--0.59) & 0.49 (0.38--0.58) \\
+Reference: 14 region-of-interest features & -- & -- & 0.56 (0.47--0.65) & -- \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{adjustwidth}
+\vspace{2pt}
+\begin{adjustwidth}{-\extralength}{0cm}
+\noindent{\footnotesize AUC (95\% CI) as in Table~\ref{tab:Table2} (subject-wise nested cross-validation, 20 repetitions; participant bootstrap). Region: mean of the channels in each 32-channel BioSemi block (A--D) per band; global: mean of all channels per band. Exclusion: channels with FOOOF R$^{2}$ $<$ 0.9 or muscle-index robust z > 3 (median imputation inside the pipeline at channel level; mean of kept channels at region and global level). LR: L2 logistic regression. Prespecified criterion for stating that region averaging removes the pattern: channel minus region $\geq$ 0.10 with both classifiers (no exclusion); observed 0.096 (SVM) and 0.171 (LR).}
+\end{adjustwidth}
+\end{table}

@@ -1,0 +1,5 @@
+﻿analysis,n_perm,n_outer,n_inner,pos_min,pos_max,single_class_outer,single_class_inner,consecutive_pairs,consecutive_same_fold,consecutive_rate,numeric_consecutive_pairs,numeric_consecutive_same_fold,numeric_consecutive_rate
+Y1a,1000,100000,500000.0,2.0,18.0,0.0,17.0,,,,,,
+Y2,1000,100000,500000.0,4.0,24.0,0.0,1.0,,,,,,
+Y3b,200,20000,100000.0,0.0,12.0,35.0,714.0,,,,,,
+Y1a_gercek_ardisik,0,100,,,,,,2200.0,45.0,0.020454545454545454,1720.0,41.0,0.023837209302325583

@@ -1,0 +1,11 @@
+﻿Comparison,Band,Sign,Channels (n),Channel labels,Cluster p,Peak t (channel),Hedges' g,Fraction in C block
+sg vs cg,delta,+,1,C30,0.065,2.91 (C30),0.56,1.00
+sg vs cg,theta,−,2,"C17, C29",0.040,-3.00 (C29),-0.57,1.00
+sg vs cg,beta,−,1,C32,0.064,-2.94 (C32),-0.56,1.00
+"sg vs cg, adjusted",delta,+,4,"C29, C30, D7, D8",0.016,3.41 (C29),0.67,0.50
+"sg vs cg, adjusted",delta,+,1,C32,0.062,2.98 (C32),0.57,1.00
+"sg vs cg, adjusted",beta,−,1,C32,0.060,-3.02 (C32),-0.58,1.00
+sg2 vs cg,alpha,−,1,A4,0.039,-2.93 (A4),-0.69,0.00
+sg2 vs cg,alpha,−,1,B22,0.039,-2.94 (B22),-0.70,0.00
+sg2 vs cg,beta,+,19,"A1, B1, B20, B31, B32, C1, C2, C3, C11, C12, C22, C23, C24, C25, D1, D2, D3, D4, D14",0.008,3.24 (D2),0.72,0.47
+sg2 vs cg,beta,+,1,B12,0.101,2.66 (B12),0.63,0.00

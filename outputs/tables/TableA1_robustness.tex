@@ -1,0 +1,35 @@
+\begin{table}[H]
+\caption{Robustness checks.\label{tab:TableS5}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lll}
+\toprule
+Quantity & Reference & Check \\
+\midrule
+\multicolumn{3}{l}{\textit{Folds stratified by participant (reference: original folds)}} \\
+AUC, sg vs cg & 0.77 (0.69--0.83) & 0.77 (0.70--0.84) \\
+Transfer AUC $\bar{T}$, sg $\rightarrow$ sg2 & 0.59 (0.47--0.70) & 0.59 (0.47--0.71) \\
+Transfer gap $\Delta$, sg $\rightarrow$ sg2 & 0.18 (0.07--0.30) & 0.18 (0.07--0.30) \\
+p for the AUC; p for $\bar{T}$ (1000 permutations) & $<$0.001; 0.094 & $<$0.001; 0.077 \\
+AUC, sg2 vs cg & 0.57 (0.48--0.66) & 0.54 (0.44--0.64) \\
+Transfer gap $\Delta$, sg2 $\rightarrow$ sg & 0.04 ($-$0.05--0.14) & $-$0.01 ($-$0.12--0.10) \\
+\midrule
+\multicolumn{3}{l}{\textit{Number of participants (100 random draws)}} \\
+Pattern 1, sg vs cg (44/22): 22 controls drawn from all 66 & 0.68 & 0.67 [0.58--0.83] \\
+sg2 vs cg (24/66): 24 participants drawn from sg instead of sg2 & 0.54 & 0.71 [0.63--0.78] \\
+\midrule
+\multicolumn{3}{l}{\textit{One participant left out of the evaluation}} \\
+Source AUC $\bar{S}$ & 0.77 & 0.76--0.78 \\
+Transfer AUC $\bar{T}$ & 0.59 & 0.57--0.60 \\
+Transfer gap $\Delta$ & 0.18 & 0.16--0.20 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{adjustwidth}
+\vspace{2pt}
+\begin{adjustwidth}{-\extralength}{0cm}
+\noindent{\footnotesize Folds: the group-stratified splitter of scikit-learn 1.7.1 does not keep the class proportions when labels are shuffled; here the folds were stratified on the list of participants, and all other steps were unchanged. The mean AUC under permuted labels was 0.49 with the original and 0.50 with the new folds. 95\% CI in parentheses. Number of participants: median AUC of 100 random draws, with the 2.5th--97.5th percentiles of the draws in brackets (not a confidence interval); the reference is the AUC of the comparison itself with the same folds. One participant left out: range over the 135 participants, each removed once from the evaluation of the main analysis; the models were not retrained.}
+\end{adjustwidth}
+\end{table}

@@ -1,0 +1,8 @@
+v1.0.0/
+_redownload/
+__pycache__/
+*.pyc
+.venv/
+.idea/
+*.log
+*.zip

@@ -1,0 +1,30 @@
+commit,author_date,type,analyses,description_en
+f8dd968,2026-12-04T21:14:31+03:00,definition,Y-F; Y1–Y9,"Definitions of Y-F and Y1–Y9 and the decision rules, before any result"
+1c2d6fd,2026-12-04T21:20:56+03:00,results,Y-F,"Y-F: features and their verification (script, features, verification files)"
+5b9b094,2026-12-05T15:49:52+03:00,code,Y1–Y4; Y6; Y8,"Common runner and report scripts, checkpoint of the observed runs, run-time measurement"
+35b8f60,2026-12-05T15:49:52+03:00,results,Y1,Y1 results
+9d9fadd,2026-12-05T15:49:53+03:00,results,Y2,Y2 results
+ded9243,2026-12-05T15:49:53+03:00,results,Y3,Y3 results
+6ae12ab,2026-12-05T15:49:53+03:00,results,Y4,Y4 results
+42e20d1,2026-12-05T15:49:53+03:00,results,Y5,Y5 script and results
+ae80cd8,2026-12-05T15:49:53+03:00,results,Y6,Y6 results
+b93023d,2026-12-05T15:49:54+03:00,results,Y7,Y7 script and results
+712a067,2026-12-05T15:49:54+03:00,results,Y8,Y8 results
+b6b7915,2026-12-05T15:49:54+03:00,results,Y9,Y9 script and results
+9eb6174,2026-12-05T15:49:54+03:00,results,Y1–Y9,"Summary: all p values, outcome of the decision rules, deviations"
+82aa163,2026-12-05T16:25:41+03:00,definition,Y5b; Y10; Y-EK,"Supplementary definitions: Y5b, Y10 and supplementary dumps, before running"
+2c57d28,2026-12-05T16:28:55+03:00,results,Y5b; Y-EK,Supplementary dumps and Y5b results
+16aeb6d,2026-12-05T16:32:52+03:00,results,Y10,Y10 script and results
+b960ab0,2026-12-05T16:53:29+03:00,definition,figures; tables,"Definitions of the summary CSVs, tables and figures, before running"
+05137c2,2026-12-05T16:54:32+03:00,results,summary CSVs,Summary CSVs from saved results
+70f20ca,2026-12-05T16:57:08+03:00,outputs,tables,Tables generated from saved results
+829325b,2026-12-05T16:57:25+03:00,outputs,tables,Tables generated from saved results: × and ∈ written with their LaTeX equivalents in the notes
+5fdb4da,2026-12-05T17:01:41+03:00,outputs,figures,Figures generated from saved results
+e7295fc,2026-12-24T23:23:30+03:00,definition,Z0–Z6,"Definitions of the sensitivity analyses Z0–Z6, before their results"
+2f09d6c,2026-12-24T23:32:30+03:00,code,Z0–Z6,Scripts of Z0–Z6 and their test with synthetic data
+81c53f7,2026-12-25T00:13:30+03:00,results,Z0a; Z0c; Z1; Z2a; Z2c; Z3b; Z4–Z6,"Results that need no permutations; observed runs of Z0b, Z2b and Z3a"
+b052aa2,2026-12-25T05:53:37+03:00,results,Z0b; Z2b; Z3a,Permutations and report
+619bf83,2026-12-25T11:59:16+03:00,definition,Z7; tables; figures,Definitions of the comparisons Z7 (values already known) and of the final tables and figures
+f1295ec,2026-12-25T11:59:16+03:00,code,Z7; tables; figures,"Scripts of Z7, tables and figures"
+c1377b6,2026-12-25T11:59:59+03:00,results,Z7,Z7 results
+eebf3a3,2026-12-25T12:01:29+03:00,outputs,tables; figures,Tables and figures generated from saved results

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Cohort-transfer validation (CTV) of resting-state EEG classification: code, analysis definitions and results"
+authors:
+  - family-names: Melek
+    given-names: Mesut
+    orcid: "https://orcid.org/0000-0002-7152-7788"
+    affiliation: "Department of Software Engineering, Gümüşhane University, Türkiye"
+  - family-names: Melek
+    given-names: Negin
+    orcid: "https://orcid.org/0000-0001-5297-5545"
+    affiliation: "Department of Electrical and Electronics Engineering, Gümüşhane University, Türkiye"
+repository-code: "https://github.com/masoudmaleki/cohort-transfer-validation-eeg"
+license: MIT
+version: "1.0"
+date-released: "2026-12-25"
+keywords:
+  - EEG
+  - resting state
+  - cross-validation
+  - external validation
+  - cohort-transfer validation
+  - generalization
+  - data leakage
+  - machine learning
+abstract: "Python code, time-stamped analysis definitions and result files for cohort-transfer validation (CTV) of resting-state EEG classification, applied to an open dataset of juvenile offenders and controls (OpenNeuro ds006923)."

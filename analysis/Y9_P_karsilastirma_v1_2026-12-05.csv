@@ -1,0 +1,3 @@
+﻿variant,cell,model,n_reps,subj_auc,rep_min,rep_max,subj_auc_p2_5,subj_auc_p97_5,row_auc,null_metric,null_mean,p_perm,source_file,source_line,rep_range_source
+primary,P,RF,20,0.7273221343873517,0.6424571805006588,0.7952898550724637,0.6676465744400527,0.7877017457180501,0.6992316164361001,,,,04b_leakage_v1_2026-10-01_results.csv,30,"04b_leakage_v1_2026-10-01_reps.csv (variant=primary, cell=P)"
+primary,P,SVM,20,0.6581192358366271,0.5886034255599473,0.7559288537549407,0.5925148221343873,0.7451333992094861,0.6351505887681159,subj_auc,0.4816380105401844,0.0099502487562189,04b_leakage_v1_2026-10-01_results.csv,31,"04b_leakage_v1_2026-10-01_reps.csv (variant=primary, cell=P)"

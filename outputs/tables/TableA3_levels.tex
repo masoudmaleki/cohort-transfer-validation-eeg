@@ -1,0 +1,31 @@
+\begin{table}[H]
+\caption{Validation levels and leakage, for the features of this study and for the precomputed features distributed with the dataset.\label{tab:TableS4}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llllll}
+\toprule
+Validation & Classifier & Row AUC & Subject AUC & Shuffled row AUC (2.5--97.5) & Shuffled subject AUC (2.5--97.5) \\
+\midrule
+\multicolumn{6}{l}{\textit{Features of this study (relative band power, 465-s eyes-closed block, 4 segments per participant)}} \\
+Segment-level split & SVM & 1.00 & 1.00 & 0.99 (0.98--1.00) & 1.00 (0.98--1.00) \\
+Subject-level split & SVM & -- & 0.77 (0.69--0.83) & -- & 0.49 (0.41--0.59) \\
+Cohort level, shared controls (sg $\rightarrow$ sg2, $\bar{T}$) & SVM & -- & 0.59 (0.47--0.70) & -- & 0.51 (0.40--0.62) \\
+\midrule
+\multicolumn{6}{l}{\textit{Features distributed with the dataset (112 participants, 448 rows)}} \\
+Row-wise 5-fold, selection on all data (N1) & RF & 0.86 & 0.91 & 0.77 (0.70--0.83) & 0.83 (0.75--0.90) \\
+Row-wise 5-fold, selection on all data (N1) & SVM & 0.84 & 0.88 & 0.73 (0.67--0.79) & 0.78 (0.68--0.86) \\
+Row-wise 5-fold, selection within folds (N2) & RF & 0.85 & 0.90 & 0.73 (0.63--0.82) & 0.80 (0.70--0.88) \\
+Row-wise 5-fold, selection within folds (N2) & SVM & 0.81 & 0.86 & 0.66 (0.57--0.76) & 0.71 (0.60--0.81) \\
+Subject-wise (P) & RF & 0.70 & 0.73 [0.64--0.80] & -- & -- \\
+Subject-wise (P) & SVM & 0.64 & 0.66 [0.59--0.76] & -- & 0.48 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{adjustwidth}
+\vspace{2pt}
+\begin{adjustwidth}{-\extralength}{0cm}
+\noindent{\footnotesize Segment-level split: the four segments of a participant can fall into training and test folds (no grouping). Row AUC: one score per segment; subject AUC: mean held-out score of the four segments of a participant, averaged after splitting; 20 repetitions; shuffled labels: 200 participant-level permutations $\times$ 1 repetition (descriptive). Subject-level split: primary analysis (Table~\ref{tab:Table2}); shuffled: 1000 permutations. Cohort level: transfer AUC $\bar{T}$ (Table~\ref{tab:Table3}); shuffled: $\bar{T}$ under the same 1000 permutations. 95\% CI in parentheses where available. Dataset features: N1 and N2 with row-wise 5-fold cross-validation, 10 repetitions; shuffled: 200 permutations $\times$ 1 repetition (descriptive). Subject-wise P: 20 repetitions, range over repetitions in brackets; shuffled subject AUC: mean over 200 permutations (SVM only). RF: random forest.}
+\end{adjustwidth}
+\end{table}

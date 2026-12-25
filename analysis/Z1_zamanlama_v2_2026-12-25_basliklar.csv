@@ -1,0 +1,4 @@
+﻿history_id,n,grup_sg,grup_sg2,grup_cg,oruntu_1,oruntu_2,oruntu_3,dalga_erken,dalga_gec,metin
+1,135,45,24,66,71,26,38,17,49,"EEG.etc.eeglabvers = '2022.0'; % this tracks which version of EEGLAB is being used, you may ignore it
+EEG = eeg_checkset( EEG );
+EEG = eeg_checkset( EEG );"

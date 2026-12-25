@@ -1,0 +1,28 @@
+\begin{table}[H]
+\caption{Cohort-transfer validation. Every row compares the source and the transfer AUC of the same models.\label{tab:Table3}}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\small
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llll}
+\toprule
+Transfer & Source AUC $\bar{S}$ (95\% CI) & Transfer AUC $\bar{T}$ (95\% CI) & Transfer gap $\Delta$ (95\% CI) \\
+\midrule
+\multicolumn{4}{l}{\textit{Shared controls: source and transfer AUC use the same held-out controls}} \\
+sg $\rightarrow$ sg2 (main analysis) & 0.77 (0.70--0.83) & 0.59 (0.47--0.70) & 0.18 (0.07--0.30) \\
+sg $\rightarrow$ sg2, adjusted for age, clock time, muscle index & 0.74 (0.68--0.80) & 0.60 (0.51--0.71) & 0.14 (0.03--0.24) \\
+sg2 $\rightarrow$ sg & 0.57 (0.48--0.66) & 0.52 (0.45--0.59) & 0.04 ($-$0.05--0.14) \\
+\midrule
+\multicolumn{4}{l}{\textit{Two-sided transfer: source sg and late controls}} \\
+New offenders: sg2 vs held-out late controls & 0.79 (0.72--0.85) & 0.61 (0.50--0.72) & 0.18 (0.08--0.28) \\
+New controls: held-out sg vs early controls & 0.79 (0.72--0.85) & 0.67 (0.55--0.78) & 0.12 (0.01--0.24) \\
+New offenders and new controls: sg2 vs early controls & 0.79 (0.72--0.85) & 0.47 (0.33--0.62) & 0.32 (0.16--0.48) \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{adjustwidth}
+\vspace{2pt}
+\begin{adjustwidth}{-\extralength}{0cm}
+\noindent{\footnotesize $\bar{S}$ and $\bar{T}$: means over 100 folds of the AUC on the held-out source participants and on the transfer comparison of the row; $\Delta$ = $\bar{S}$ $-$ $\bar{T}$. 95\% CI from a joint participant bootstrap in which each participant carries the same weight in all AUCs and folds (2000 resamples); the models were not refitted, and the folds are not independent experiments. Main analysis: p for $\bar{T}$ = 0.094 (1000 label permutations of the source model); retention ratio TRR = ($\bar{T}$ $-$ 0.5)/($\bar{S}$ $-$ 0.5) = 0.32 ($-$0.13--0.73), a secondary quantity that is not interpreted when the interval of $\bar{S}$ or $\bar{T}$ includes 0.5. Adjusted: the linear effects of the three variables were estimated in the training controls and removed. Two-sided transfer: the 17 early controls (February and March 2022) were kept out of training together with sg2, and the 49 late controls (May to September 2022) served as source controls. With sg2 and the models held fixed, replacing the late by the early controls lowered the AUC by 0.14 (0.01--0.27; post hoc comparison).}
+\end{adjustwidth}
+\end{table}

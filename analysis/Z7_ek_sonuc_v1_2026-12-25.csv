@@ -1,0 +1,6 @@
+﻿analysis,measure,value,ci_low,ci_high,n_pos,n_neg,note
+Z7a,A10 − A11 (sg2 sabit; geç kontroller yerine erken kontroller),0.144828,0.012335,0.272242,24,49 → 17,sonradan tanımlandı; betimsel
+Z7b,"yalnız zamanlama, sg2 – cg, kişi AUC",0.719287,0.627173,0.802989,24,66,"SVM, altı değişken; Y3b dış katları; sonradan tanımlandı; betimsel"
+Z7b,"EEG karşılığı (kayıtlı Y3b), kişi AUC",0.567045,0.4779,0.662182,24,66,kayıtlı
+Z7c,"Golden Distance, rastgele atama referansı 45/66",0.763258,,,45,66,beklenen karışıklık matrisinden
+Z7c,"Golden Distance, rastgele atama referansı 24/66",0.789674,,,24,66,beklenen karışıklık matrisinden

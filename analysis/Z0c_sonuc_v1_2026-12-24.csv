@@ -1,0 +1,6 @@
+﻿analysis,measure,value,ci_low,ci_high,n_pos,n_neg,n_target,N_perm,p,note
+Z0c,kişi AUC,0.535,0.4398,0.64,24.0,66.0,,,,
+Z0c,S_bar,0.5381,0.4355,0.6412,24.0,66.0,45.0,,,
+Z0c,T_bar,0.5449,0.4708,0.6182,24.0,66.0,45.0,,,
+Z0c,Delta,-0.0068,-0.1189,0.0998,24.0,66.0,45.0,,,
+Z0c,bootstrap p (Δ ≤ 0),0.555,,,,,,,,
